@@ -1,3 +1,8 @@
+> **Archived (2026-11-26).** Kept for reference and not maintained. The placeholder-sanitised
+> Bosnian tool-calling corpus that superseded it lives in
+> [gamai-io/agentmujo-training](https://github.com/gamai-io/agentmujo-training). The GGUF
+> weights stay on Hugging Face but are not updated.
+
 <div align="center">
 
 # 🟣 GAMA Agent 35B
